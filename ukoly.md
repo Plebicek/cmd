@@ -1,13 +1,3 @@
-# 🛡️ Mise: Diagnostika Systému (Cvičení CMD)
-
-Jste v roli IT technika, který byl přivolán k neznámému počítači. Vaším úkolem je zanalyzovat systém, vytvořit zprávy o hardwaru a síti, utřídit data a nakonec po sobě bezpečně uklidit.
-
-**Důležitá pravidla:**
-*   Pro doplňování názvů složek a souborů používejte klávesu **TAB**.
-*   Cesty s mezerami pište vždy do **uvozovek**.
-*   **Pozor:** V terminálu neexistuje "Zpět" ani "Koš"!
-
----
 
 ## 📍 Část 1: Ovládnutí prostoru (Navigace a cesty)
 
